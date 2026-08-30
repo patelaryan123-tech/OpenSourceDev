@@ -1,0 +1,64 @@
+{
+  "name": "devkit-pro-cli",
+  "version": "1.0.0",
+  "description": "A developer productivity CLI for project setup, code generation and project health checks",
+  "type": "module",
+  "bin": {
+    "devkit": "./bin/devkit.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node bin/devkit.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "node --experimental-vm-modules node_modules/.bin/eslint src tests"
+  },
+  "keywords": [
+    "cli",
+    "devkit",
+    "developer-tools",
+    "productivity",
+    "code-generator",
+    "project-generator",
+    "boilerplate",
+    "scaffolding",
+    "health-check",
+    "environment",
+    "react",
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/devkit-pro-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/devkit-pro-cli/issues"
+  },
+  "homepage": "https://github.com/yourusername/devkit-pro-cli#readme",
+  "dependencies": {
+    "boxen": "^7.1.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "inquirer": "^9.3.7",
+    "ora": "^8.1.1"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.1.1",
+    "vitest": "^2.1.1"
+  }
+}
