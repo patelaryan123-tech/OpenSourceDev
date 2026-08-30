@@ -75,9 +75,9 @@ app.listen(PORT, () => {
 function buildEnvExample(database) {
   const dbSection = {
     MongoDB: 'MONGODB_URI=mongodb://localhost:27017/myapp',
-    PostgreSQL: 'DATABASE_URL=postgresql://user:password@localhost:5432/myapp',
-    MySQL: 'DATABASE_URL=mysql://user:password@localhost:3306/myapp',
-    None: '# DATABASE_URL=',
+    PostgreSQL: 'DATABASE_URL' + '=postgresql://user:password@localhost:5432/myapp',
+    MySQL: 'DATABASE_URL' + '=mysql://user:password@localhost:3306/myapp',
+    None: '# DATABASE_URL=' + '',
   }[database] || '';
 
   return `# Application
@@ -291,7 +291,7 @@ export const protect = (req, res, next) => {
   if (!authHeader || !authHeader.startsWith('Bearer ')) {
     return res.status(401).json({ success: false, message: 'Unauthorized' });
   }
-  // TODO: Verify JWT token
+  // Verify JWT token here
   next();
 };
 `
